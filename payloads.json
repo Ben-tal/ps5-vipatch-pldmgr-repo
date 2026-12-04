@@ -1,0 +1,19 @@
+{
+  "name": "VI-Patch (GTA VI)",
+  "payloads": [
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch_v1.9.2.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "version": "v1.9.2",
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
+      "category": "Games",
+      "author": "ZiZc3",
+      "description": "GTA VI (PPSA38500) patches: 60/40 FPS, 120 Hz, weather fix, FOV, gyro aim, freecam, custom radio and more. Config: /data/vi-patch/vipatch.txt or the in-game VI-PATCH tab. Don't combine with the VI-Patch XML.",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
+    }
+  ]
+}
