@@ -1,5 +1,5 @@
 {
-  "name": "VI-Patch (GTA VI)",
+  "name": "GTA VI payloads (VI-Patch + LPZ Framegen)",
   "payloads": [
     {
       "id": "vi-patch",
@@ -11,9 +11,23 @@
       "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
       "category": "Games",
       "author": "ZiZc3",
-      "description": "GTA VI (PPSA38500) patches: 60/40 FPS, 120 Hz, weather fix, FOV, gyro aim, freecam, custom radio and more. Config: /data/vi-patch/vipatch.txt or the in-game VI-PATCH tab. Don't combine with the VI-Patch XML.",
+      "description": "GTA VI (PPSA38500) patches: weather fix, FOV, gyro aim, freecam, custom radio and more. Config: /data/vi-patch/vipatch.txt or the in-game VI-PATCH tab. Don't combine with the VI-Patch XML.",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/HEAD/README.md"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen_v1.3.3.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "version": "v1.3.3",
+      "last_update": "2026-12-03",
+      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "category": "Games",
+      "author": "Lilpez",
+      "description": "GTA VI frame generation for base PS5: locked 30 -> 60 FPS (MihawkGen). Works with VI-Patch (keep its 60 FPS / 120 Hz / 1080p off). Menu: hold L1+R1+Right or http://<PS5 IP>:7979.",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/HEAD/README.md"
     }
   ]
 }
